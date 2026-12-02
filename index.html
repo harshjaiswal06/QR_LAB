@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QR LAB — Make It Scannable</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <a href="#" class="logo">
+            <span class="logo-symbol">Q.</span>
+            <span>QR LAB</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#create" class="nav-active">CREATE</a>
+            <a href="#features">FEATURES</a>
+            <a href="#about">ABOUT</a>
+        </div>
+
+        <div class="nav-right">
+            <span class="online-dot"></span>
+            <span>YOUR CREATIVE SPACE</span>
+        </div>
+
+    </nav>
+
+
+    <!-- Main Container -->
+
+    <main class="container">
+
+        <!-- Hero -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    YOUR IDEAS, ENCODED.
+                </div>
+
+                <h1>
+                    Make it<br>
+                    <span class="hero-highlight">scannable.</span>
+                    <span class="hero-outline">Make it yours.</span>
+                </h1>
+
+                <p>
+                    Turn links, thoughts and information into
+                    something people can scan. Create QR codes
+                    that actually look good.
+                </p>
+
+                <a href="#create" class="hero-button">
+                    START CREATING <span>↘</span>
+                </a>
+
+            </div>
+
+            <div class="hero-decoration">
+                <div class="decoration-circle"></div>
+                <div class="decoration-text">DESIGN<br>WITHOUT<br>LIMITS.</div>
+                <span class="decoration-index">001 / 026</span>
+            </div>
+
+        </section>
+
+
+        <!-- Generator Workspace -->
+
+        <section class="workspace" id="create">
+
+            <div class="workspace-heading">
+
+                <div>
+                    <span class="section-index">01 / WORKSPACE</span>
+                    <h2>Build your code.</h2>
+                </div>
+
+                <span class="workspace-status">
+                    <span></span> READY TO CREATE
+                </span>
+
+            </div>
+
+
+            <div class="workspace-grid">
+
+                <!-- Editor -->
+
+                <div class="editor">
+
+                    <!-- Content -->
+
+                    <div class="editor-block">
+
+                        <div class="block-heading">
+                            <div>
+                                <span class="block-number">01</span>
+                                <h3>What are we sharing?</h3>
+                            </div>
+
+                            <span class="block-tag">CONTENT</span>
+                        </div>
+
+
+                        <div class="type-selector">
+
+                            <button class="type-button active"
+                                data-type="url">↗ URL</button>
+
+                            <button class="type-button"
+                                data-type="text">Aa TEXT</button>
+
+                            <button class="type-button"
+                                data-type="wifi">⌁ WI-FI</button>
+
+                            <button class="type-button"
+                                data-type="contact">♙ CONTACT</button>
+
+                        </div>
+
+
+                        <!-- URL -->
+
+                        <div class="content-form" id="url-form">
+
+                            <label for="url-input">WEBSITE ADDRESS</label>
+
+                            <input
+                                type="url"
+                                id="url-input"
+                                placeholder="https://yourwebsite.com"
+                            >
+
+                        </div>
+
+
+                        <!-- TEXT -->
+
+                        <div class="content-form hidden" id="text-form">
+
+                            <label for="text-input">YOUR MESSAGE</label>
+
+                            <textarea
+                                id="text-input"
+                                placeholder="Write something worth sharing..."
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- WIFI -->
+
+                        <div class="content-form hidden" id="wifi-form">
+
+                            <label for="wifi-ssid">NETWORK NAME</label>
+                            <input id="wifi-ssid" placeholder="Your Wi-Fi name">
+
+                            <label for="wifi-password">PASSWORD</label>
+                            <input id="wifi-password" type="password"
+                                placeholder="Your Wi-Fi password">
+
+                            <label for="wifi-security">SECURITY</label>
+
+                            <select id="wifi-security">
+                                <option value="WPA">WPA / WPA2</option>
+                                <option value="WEP">WEP</option>
+                                <option value="nopass">No password</option>
+                            </select>
+
+                        </div>
+
+
+                        <!-- CONTACT -->
+
+                        <div class="content-form hidden" id="contact-form">
+
+                            <label for="contact-name">FULL NAME</label>
+                            <input id="contact-name" placeholder="Your name">
+
+                            <label for="contact-phone">PHONE NUMBER</label>
+                            <input id="contact-phone" placeholder="+91 9876543210">
+
+                            <label for="contact-email">EMAIL</label>
+                            <input id="contact-email" type="email"
+                                placeholder="hello@example.com">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Design -->
+
+                    <div class="editor-block">
+
+                        <div class="block-heading">
+                            <div>
+                                <span class="block-number">02</span>
+                                <h3>Make it yours.</h3>
+                            </div>
+
+                            <span class="block-tag">DESIGN</span>
+                        </div>
+
+
+                        <div class="color-controls">
+
+                            <div class="color-option">
+                                <div>
+                                    <span>Foreground</span>
+                                    <small>QR pattern</small>
+                                </div>
+
+                                <input type="color" id="qr-color"
+                                    value="#171717">
+                            </div>
+
+
+                            <div class="color-option">
+                                <div>
+                                    <span>Background</span>
+                                    <small>Canvas color</small>
+                                </div>
+
+                                <input type="color" id="bg-color"
+                                    value="#ffffff">
+                            </div>
+
+                        </div>
+
+
+                        <div class="size-control">
+
+                            <div class="size-heading">
+                                <label for="qr-size">QR DIMENSIONS</label>
+                                <span id="size-label">256 PX</span>
+                            </div>
+
+                            <input type="range" id="qr-size"
+                                min="128" max="512" step="32" value="256">
+
+                        </div>
+
+
+                        <div class="style-presets">
+
+                            <span>QUICK PRESETS</span>
+
+                            <div class="preset-list">
+
+                                <button class="preset active"
+                                    data-fg="#171717"
+                                    data-bg="#ffffff">
+                                    <span class="preset-dot black"></span>
+                                    CLASSIC
+                                </button>
+
+                                <button class="preset"
+                                    data-fg="#10110F"
+                                    data-bg="#C6F36B">
+                                    <span class="preset-dot lime"></span>
+                                    LIME
+                                </button>
+
+                                <button class="preset"
+                                    data-fg="#ffffff"
+                                    data-bg="#29254B">
+                                    <span class="preset-dot violet"></span>
+                                    NIGHT
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <button class="generate-button" id="generate-btn">
+                        <span>GENERATE MY QR CODE</span>
+                        <span class="generate-arrow">↗</span>
+                    </button>
+
+                    <p class="editor-note">
+                        YOUR CONTENT IS PROCESSED LOCALLY IN YOUR BROWSER.
+                    </p>
+
+                </div>
+
+
+                <!-- Preview -->
+
+                <div class="preview-area">
+
+                    <div class="preview-top">
+                        <span>03 / LIVE ARTBOARD</span>
+                        <span class="live-status">
+                            <span></span> LIVE PREVIEW
+                        </span>
+                    </div>
+
+
+                    <div class="artboard" id="qr-canvas">
+
+                        <div class="qr-placeholder">
+
+                            <div class="placeholder-mark">Q.</div>
+
+                            <h3>Your canvas<br>is waiting.</h3>
+
+                            <p>
+                                Add your content and generate
+                                your first QR code.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="preview-meta">
+
+                        <div>
+                            <small>FORMAT</small>
+                            <strong>PNG</strong>
+                        </div>
+
+                        <div>
+                            <small>SIZE</small>
+                            <strong id="dimension-value">256 × 256</strong>
+                        </div>
+
+                        <div>
+                            <small>STATUS</small>
+                            <strong id="qr-status">EMPTY</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="preview-actions">
+
+                        <button id="download-btn" disabled>
+                            ↓ DOWNLOAD PNG
+                        </button>
+
+                        <button id="copy-btn" disabled>
+                            COPY CONTENT
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Features -->
+
+        <section class="features" id="features">
+
+            <div class="feature-intro">
+                <span class="section-index">02 / THE EXPERIENCE</span>
+                <h2>More than<br>a square.</h2>
+            </div>
+
+            <div class="feature-item">
+                <span>01</span>
+                <h3>Make it personal.</h3>
+                <p>Customize colors and create a QR code that feels like your brand.</p>
+            </div>
+
+            <div class="feature-item">
+                <span>02</span>
+                <h3>Instantly ready.</h3>
+                <p>Generate and download your QR code without an account.</p>
+            </div>
+
+            <div class="feature-item">
+                <span>03</span>
+                <h3>Made for sharing.</h3>
+                <p>Turn websites, Wi-Fi and contact information into scannable codes.</p>
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+
+        <footer id="about">
+            <a href="#" class="logo">
+                <span class="logo-symbol">Q.</span>
+                <span>QR LAB</span>
+            </a>
+
+            <p>MADE TO BE SCANNED. BUILT TO BE SHARED.</p>
+
+            <span>© 2026 QR LAB</span>
+        </footer>
+
+    </main>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
